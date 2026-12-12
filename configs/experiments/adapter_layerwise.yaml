@@ -1,0 +1,28 @@
+# Experiment 4: Selective Layer-Wise Freezing + Bottleneck Adapters
+experiment_name: "adapter_layerwise"
+regime: "adapter_layerwise"
+description: "Freeze bottom 6 morphological/script layers, unfreeze top syntactic/semantic layers with lightweight bottleneck adapters."
+
+model:
+  paradigm: "encoder"
+  backbone_key: "muril"
+  use_karaka_head: false
+  use_ged_gate: true
+
+peft:
+  enabled: true
+  method: "adapter_layerwise"
+  freeze_bottom_n_layers: 6
+  freeze_embeddings: true
+  adapter_bottleneck_dim: 64
+  adapter_dropout: 0.1
+  adapter_activation: "gelu"
+
+training:
+  learning_rate: 1.0e-4
+  num_train_epochs: 6
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  focal_loss_gamma: 2.0
+  ged_gate_threshold: 0.50
+  gradient_checkpointing: true

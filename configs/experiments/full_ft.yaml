@@ -1,0 +1,22 @@
+# Experiment 1: Standard Full Fine-Tuning (Baseline for catastrophic forgetting & VRAM cost)
+experiment_name: "full_ft"
+regime: "full_ft"
+description: "Update all backbone and task-head parameters under identical splits and seeds."
+
+model:
+  paradigm: "encoder"  # Override via CLI to 'seq2seq' for IndicBART / mT5
+  backbone_key: "muril"
+  use_karaka_head: false
+  use_ged_gate: true
+
+peft:
+  enabled: false
+
+training:
+  learning_rate: 2.0e-5
+  num_train_epochs: 5
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  focal_loss_gamma: 2.0
+  ged_gate_threshold: 0.50
+  gradient_checkpointing: true

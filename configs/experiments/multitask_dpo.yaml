@@ -1,0 +1,40 @@
+# Experiment 5: Two-Stage Multi-Task Karaka SFT + Preference Alignment (DPO / ORPO)
+experiment_name: "multitask_dpo"
+regime: "multitask_dpo"
+description: "Stage 1: Multi-Task Edit Tag + Karaka Semantic Role SFT; Stage 2: DPO/ORPO preference alignment penalizing overcorrection (FPR < 2%)."
+
+model:
+  paradigm: "encoder"  # Stage 1 runs on encoder or seq2seq; Stage 2 DPO/ORPO runs on seq2seq
+  backbone_key: "muril"
+  seq2seq_backbone_key: "indicbart"
+  use_karaka_head: true
+  use_ged_gate: true
+
+peft:
+  enabled: true
+  method: "dora"
+  r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  use_dora: true
+  bias: "none"
+  target_modules_encoder: ["query", "key", "value", "dense"]
+  target_modules_seq2seq: ["q_proj", "k_proj", "v_proj", "out_proj", "fc1", "fc2", "q", "k", "v", "o", "wi_0", "wi_1", "wo"]
+
+stage1_sft:
+  learning_rate: 1.5e-4
+  num_train_epochs: 6
+  focal_loss_gamma: 2.0
+  karaka_loss_weight: 0.35
+  ged_loss_weight: 0.25
+  ged_gate_threshold: 0.55
+
+stage2_preference:
+  algorithm: "dpo"  # Supports "dpo" or "orpo"
+  beta: 0.1
+  learning_rate: 5.0e-5
+  num_train_epochs: 2
+  max_length: 160
+  max_prompt_length: 96
+  label_smoothing: 0.0
+  target_clean_fpr_max: 0.02
