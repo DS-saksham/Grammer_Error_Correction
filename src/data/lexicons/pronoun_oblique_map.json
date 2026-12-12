@@ -1,0 +1,184 @@
+{
+  "metadata": {
+    "language": "ne",
+    "script": "Devanagari",
+    "unicode_normalization": "NFC",
+    "description": "Mandatory Nepali oblique pronominal stem morphophonemic transformations before dative postposition 'लाई'."
+  },
+  "pronoun_rules": [
+    {
+      "nominative": "ऊ",
+      "oblique_stem": "उस",
+      "correct_dative": "उसलाई",
+      "erroneous_forms": ["ऊलाई", "उलाई", "उहाँलाई_wrong_nonhon"],
+      "primary_erroneous": "ऊलाई",
+      "person": "3sg_low",
+      "ergative_confusable": "उसले"
+    },
+    {
+      "nominative": "यो",
+      "oblique_stem": "यस",
+      "correct_dative": "यसलाई",
+      "erroneous_forms": ["योलाई"],
+      "primary_erroneous": "योलाई",
+      "person": "3sg_proximal",
+      "ergative_confusable": "यसले"
+    },
+    {
+      "nominative": "त्यो",
+      "oblique_stem": "त्यस",
+      "correct_dative": "त्यसलाई",
+      "erroneous_forms": ["त्योलाई"],
+      "primary_erroneous": "त्योलाई",
+      "person": "3sg_distal",
+      "ergative_confusable": "त्यसले"
+    },
+    {
+      "nominative": "को",
+      "oblique_stem": "कस",
+      "correct_dative": "कसलाई",
+      "erroneous_forms": ["कोलाई"],
+      "primary_erroneous": "कोलाई",
+      "person": "interrogative",
+      "ergative_confusable": "कसले"
+    },
+    {
+      "nominative": "जो",
+      "oblique_stem": "जस",
+      "correct_dative": "जसलाई",
+      "erroneous_forms": ["जोलाई"],
+      "primary_erroneous": "जोलाई",
+      "person": "relative",
+      "ergative_confusable": "जसले"
+    },
+    {
+      "nominative": "हामी",
+      "oblique_stem": "हामी",
+      "correct_dative": "हामीलाई",
+      "erroneous_forms": ["हाम्रोलाई", "हाम्रालाई", "हामीहरुलाई"],
+      "primary_erroneous": "हाम्रोलाई",
+      "person": "1pl",
+      "ergative_confusable": "हामीले"
+    },
+    {
+      "nominative": "म",
+      "oblique_stem": "म",
+      "correct_dative": "मलाई",
+      "erroneous_forms": ["मैलाई", "मेरोलाई"],
+      "primary_erroneous": "मेरोलाई",
+      "person": "1sg",
+      "ergative_confusable": "मैले"
+    },
+    {
+      "nominative": "तिमी",
+      "oblique_stem": "तिमी",
+      "correct_dative": "तिमीलाई",
+      "erroneous_forms": ["तिम्रोलाई", "तिमिलेलाई"],
+      "primary_erroneous": "तिम्रोलाई",
+      "person": "2sg_mid",
+      "ergative_confusable": "तिमीले"
+    },
+    {
+      "nominative": "तँ",
+      "oblique_stem": "तँ",
+      "correct_dative": "तँलाई",
+      "erroneous_forms": ["तैँलाई", "तेरोलाई"],
+      "primary_erroneous": "तेरोलाई",
+      "person": "2sg_low",
+      "ergative_confusable": "तैँले"
+    },
+    {
+      "nominative": "उनी",
+      "oblique_stem": "उन",
+      "correct_dative": "उनलाई",
+      "erroneous_forms": ["उनीलाई", "उनकोलाई"],
+      "primary_erroneous": "उनीलाई",
+      "person": "3sg_mid",
+      "ergative_confusable": "उनले"
+    },
+    {
+      "nominative": "यिनी",
+      "oblique_stem": "यिन",
+      "correct_dative": "यिनलाई",
+      "erroneous_forms": ["यिनीलाई"],
+      "primary_erroneous": "यिनीलाई",
+      "person": "3sg_proximal_mid",
+      "ergative_confusable": "यिनले"
+    },
+    {
+      "nominative": "तिनी",
+      "oblique_stem": "तिन",
+      "correct_dative": "तिनलाई",
+      "erroneous_forms": ["तिनीलाई"],
+      "primary_erroneous": "तिनीलाई",
+      "person": "3sg_distal_mid",
+      "ergative_confusable": "तिनले"
+    },
+    {
+      "nominative": "उहाँ",
+      "oblique_stem": "उहाँ",
+      "correct_dative": "उहाँलाई",
+      "erroneous_forms": ["उहाँकोलाई"],
+      "primary_erroneous": "उहाँकोलाई",
+      "person": "3sg_high",
+      "ergative_confusable": "उहाँले"
+    },
+    {
+      "nominative": "तपाईं",
+      "oblique_stem": "तपाईं",
+      "correct_dative": "तपाईंलाई",
+      "erroneous_forms": ["तपाईंकोलाई"],
+      "primary_erroneous": "तपाईंकोलाई",
+      "person": "2sg_high",
+      "ergative_confusable": "तपाईंले"
+    }
+  ],
+  "erroneous_to_correct": {
+    "ऊलाई": "उसलाई",
+    "उलाई": "उसलाई",
+    "योलाई": "यसलाई",
+    "त्योलाई": "त्यसलाई",
+    "कोलाई": "कसलाई",
+    "जोलाई": "जसलाई",
+    "हाम्रोलाई": "हामीलाई",
+    "हाम्रालाई": "हामीलाई",
+    "मेरोलाई": "मलाई",
+    "मैलाई": "मलाई",
+    "तिम्रोलाई": "तिमीलाई",
+    "तेरोलाई": "तँलाई",
+    "तैँलाई": "तँलाई",
+    "उनीलाई": "उनलाई",
+    "यिनीलाई": "यिनलाई",
+    "तिनीलाई": "तिनलाई",
+    "उहाँकोलाई": "उहाँलाई",
+    "तपाईंकोलाई": "तपाईंलाई"
+  },
+  "correct_to_primary_erroneous": {
+    "उसलाई": "ऊलाई",
+    "यसलाई": "योलाई",
+    "त्यसलाई": "त्योलाई",
+    "कसलाई": "कोलाई",
+    "जसलाई": "जोलाई",
+    "हामीलाई": "हाम्रोलाई",
+    "मलाई": "मेरोलाई",
+    "तिमीलाई": "तिम्रोलाई",
+    "तँलाई": "तेरोलाई",
+    "उनलाई": "उनीलाई",
+    "यिनलाई": "यिनीलाई",
+    "तिनलाई": "तिनीलाई"
+  },
+  "ergative_to_dative_pronouns": {
+    "मैले": "मलाई",
+    "तिमीले": "तिमीलाई",
+    "तैँले": "तँलाई",
+    "उसले": "उसलाई",
+    "उनले": "उनलाई",
+    "उहाँले": "उहाँलाई",
+    "तपाईंले": "तपाईंलाई",
+    "हामीले": "हामीलाई",
+    "यसले": "यसलाई",
+    "त्यसले": "त्यसलाई",
+    "कसले": "कसलाई",
+    "जसले": "जसलाई"
+  }
+}
